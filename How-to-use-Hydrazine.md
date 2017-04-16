@@ -24,4 +24,4 @@ _Here is an example:_
 
 **Explanation**:
 This command starts the program and sets the host (-h) to the value '127.0.0.1' and the module (-m) to 'info'.
-So, the program is going to execute the module 'info' after connecting to the server '127.0.0.1'.
+The program is going to execute the module 'info' after connecting to the server '127.0.0.1'.
