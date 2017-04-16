@@ -10,4 +10,8 @@ In order to run the program, you have to start the **terminal** (on _Linux_ and 
 _Example:_ ```cd /home/user/Downloads/hydrazine```
 
 Now that you are in the programs directory, you have to navigate to the **bin** folder, which contains the binary files. Obviously, in order to start the program, you need the **Java Runtime Environment (JRE)**. You can download it from the official website ([here](https://www.java.com)).
+
+To start the program, type the following command:
+
+```java -jar Hydrazine.jar```
 # Switches (Options)
