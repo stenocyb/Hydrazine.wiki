@@ -15,3 +15,12 @@ To start the program, type the following command:
 
 ```java -jar Hydrazine.jar```
 # Switches (Options)
+You may have noticed that the program doesn't do anything except output some text when running the command above. This is because you haven't passed any options, also called _switches_. A switch is basically a dash (-) followed by one or more characters. Some switches require an additional argument, which has to be written behind the switch and needs to be separated from it by a space. When running the command above, you see a list of available switches and a description of what they actually do.
+
+Here is an example:
+
+```java -jar Hydrazine.jar -h 127.0.0.1 -m info```
+
+Explanation:
+This command starts the program and sets the host (-h) to the value '127.0.0.1' and the module (-m) to 'info'.
+So, the program is going to execute the module 'info' after connecting to the server '127.0.0.1'.
