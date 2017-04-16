@@ -1,4 +1,4 @@
-![Hydrazine](http://i.imgur.com/WgoN7CE.png)
+![WikiLogo](http://i.imgur.com/Qxw09NE.png)
 
 # How to use this program
 
