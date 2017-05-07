@@ -1,5 +1,5 @@
 # Built-in modules:
-**Start Hydrazine with the '-l' switch in order to see a list of all available modules.**
+**Start Hydrazine with the '-l' switch in order to see a complete list of all available modules.**
 * _'**info**' module_
 * _'**icongrab**' module_
 * _'**readchat**' module_
