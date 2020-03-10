@@ -6,6 +6,7 @@
 * _'**chat**' module_
 * _'**cflood**' module_
 * _'**pflood**' module_
+* _'**cclient**' module_
 # External modules:
 * None yet, more to come.
 # Third party modules:
