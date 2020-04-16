@@ -9,7 +9,7 @@ If you have 'git' installed, you can simply download the source code by executin
 
 On Linux, you can download the binary files directly by using 'wget':
 
-```wget https://github.com/xTACTIXzZ/Hydrazine/releases/download/1.8/Hydrazine.jar```
+```wget https://github.com/xTACTIXzZ/Hydrazine/releases/download/1.8.8/Hydrazine.jar```
 
 ## Running the program
 In order to run the program, you have to start the **terminal** (on _Linux_ and _Mac OS_) or the **command prompt** (on _Windows_). Once you have the command line on screen, navigate to the folder where you have previously downloaded the project. You can do this with the ```cd``` command.
