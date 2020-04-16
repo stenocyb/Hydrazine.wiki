@@ -1,7 +1,7 @@
 # How to use Hydrazine
 ## Downloading the source code
 ### Direct download
-You can download the the binary file directly by clicking [here](^https://github.com/xTACTIXzZ/Hydrazine/releases/download/1.8.8/Hydrazine.jar) (1.8.8). Or by visiting the [releases page](https://github.com/xTACTIXzZ/Hydrazine/releases).
+You can download the the binary file directly by clicking [here](https://github.com/xTACTIXzZ/Hydrazine/releases/download/1.8.8/Hydrazine.jar) (1.8.8). Or by visiting the [releases page](https://github.com/xTACTIXzZ/Hydrazine/releases).
 ### Downloading via command line
 If you have 'git' installed, you can simply download the source code by executing the following command:
 
